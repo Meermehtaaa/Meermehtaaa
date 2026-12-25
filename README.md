@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi, I'm Meer Mehta 👋
 
-<!--
-**Meermehtaaa/Meermehtaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Consumer Economics student at the University of Georgia, concentrating in Applied Consumer Analytics. I'm interested in corporate finance, financial planning and analysis (FP&A), consulting, and data analytics.
 
-Here are some ideas to get you started:
+## 🎓 Education
+- University of Georgia
+- B.S. in Consumer Economics
+- Concentration: Applied Consumer Analytics
+- GPA: 3.66/4.00
+- Expected Graduation: December 2027
+- HOPE Scholarship Recipient
+- Study Abroad: Terry College of Business — Business in Italy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💼 Professional Experience
+
+**Finance & Operations Intern | Playstop Cafe**
+- Financial statement and performance analysis
+- Budgeting, forecasting, and variance analysis
+- Excel-based financial reporting
+
+**Optician Representative | LensCrafters**
+- Sales and consumer data analysis
+- Inventory planning and customer service
+
+## 🛠️ Skills
+
+**Technical**
+- Microsoft Excel
+- Microsoft PowerPoint
+- Data Analysis
+
+**Finance**
+- Financial Modeling
+- Budgeting & Forecasting
+- Financial Statement Analysis
+- Variance Analysis
+- Scenario & Sensitivity Analysis
+
+## 📊 Academic Projects
+
+**Personal Financial Planning & Cash Flow Analysis**
+- Excel-based financial modeling, expense tracking, and budget analysis.
+
+**American Housing Evolution & Consumer Preferences**
+- Market research, consumer demand analysis, and industry trends.
+
+## 🌱 Currently Learning
+
+- Python
+- Financial Data Visualization
+- Financial Analytics
+
+## 🤝 Connect With Me
+
+Open to internship opportunities in finance, consulting, and business analytics.
